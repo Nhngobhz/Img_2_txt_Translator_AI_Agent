@@ -1,0 +1,11 @@
+.env
+.dockerignore
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+Dockerfile
+.dockerignore
+api-config.yaml
+storage_api.json
+app.yaml
